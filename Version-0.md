@@ -24,10 +24,10 @@ in this version we where tasked to design an abstract shoping system with the fo
 * discount policys in appendix 3.1, 3.2
 
 Version 0 products:
-1. dictionery for commonly used terms.
-2. detailed analysis of use cases- complicated cases where splited into several smaller cases.
+1. [dictionery for commonly used terms](https://drive.google.com/open?id=1iOtu4blXvVMZhGXrQvU4cDzAy9hAf7VR).
+2. [detailed analysis of use cases](https://drive.google.com/open?id=1Hvs8fUME4V0Jfq20-c3IvGNPH4OF-L3g)- complicated cases where splited into several smaller cases.
 3. system architecture.
-4. white class diagram.
+4. [white class diagram](https://drive.google.com/open?id=1up3K9ZkLC2bp_CnL9DDAolJ0pG6Ii1_M).
 
 in addition to the following a presentation on a project management system.
 the system that was presented was Github projects boards.  
