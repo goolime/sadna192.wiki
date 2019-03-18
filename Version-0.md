@@ -2,7 +2,7 @@ in this version we where tasked to design an abstract shoping system with the fo
 * all the constraints of correctness are kept.
 * service requirments: privecy requirmnet (1) and help with errors in improving user experiences requirment (3b) are kept.
 * functional requirments: 
-  * requirement  1.1
+  * requirement 1.1
   * requirement 2.2
   * requirement 2.3
   * requirement 2.5
@@ -26,7 +26,7 @@ in this version we where tasked to design an abstract shoping system with the fo
 Version 0 products:
 1. [dictionery for commonly used terms](https://drive.google.com/open?id=1iOtu4blXvVMZhGXrQvU4cDzAy9hAf7VR).
 2. [detailed analysis of use cases](https://drive.google.com/open?id=1Hvs8fUME4V0Jfq20-c3IvGNPH4OF-L3g)- complicated cases where splited into several smaller cases.
-3. system architecture.
+3. [system architecture](https://drive.google.com/open?id=1-dhtX8L87Sy7lwCQ6QUGRjZnQCyknIGi).
 4. [white class diagram](https://drive.google.com/open?id=1up3K9ZkLC2bp_CnL9DDAolJ0pG6Ii1_M).
 
 in addition to the following a presentation on a project management system.
